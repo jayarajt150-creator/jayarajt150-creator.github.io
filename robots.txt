@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jayarajt150-creator.github.io/jayaraj-t/sitemap_index.xml
+Sitemap: https://jayarajt150-creator.github.io/sitemap_index.xml
