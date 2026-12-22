@@ -610,7 +610,44 @@ document,'script','https://connect.facebook.net/en_US/fbevents.js');
 				.lg-thumb-item.active {
 					opacity: 1;
 				}
-	         </style></head>
+	         </style>
+<style id="hero-bubble-fix">
+/* Keep glow on the pill container only, not the outer wrapper */
+.bubble {
+  background: transparent !important;
+  animation: float 6s ease-in-out infinite !important;
+  width: max-content !important;
+  max-width: none !important;
+}
+.bubble > .elementor-widget-container {
+  margin: 0 !important;
+  padding: 8px 18px !important;
+  border-radius: 999px !important;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  animation: glow 3s ease-in-out infinite !important;
+  white-space: nowrap;
+}
+.elementor-11 .elementor-element.elementor-element-06d383f {
+  top: 95px !important;
+  left: 30px !important;
+  right: auto !important;
+  z-index: 3 !important;
+}
+.elementor-11 .elementor-element.elementor-element-ed63f72 {
+  top: 390px !important;
+  left: 10px !important;
+  right: auto !important;
+  z-index: 3 !important;
+}
+.elementor-11 .elementor-element.elementor-element-817f460 {
+  top: 270px !important;
+  left: auto !important;
+  right: 15px !important;
+  z-index: 3 !important;
+}
+</style>
+</head>
 
 <body itemtype="https://schema.org/WebPage" itemscope="itemscope" class="home wp-singular page-template-default page page-id-11 wp-custom-logo wp-embed-responsive wp-theme-astra ast-desktop ast-page-builder-template ast-no-sidebar astra-4.14.5 ast-single-post ast-inherit-site-logo-transparent ast-theme-transparent-header ast-hfb-header elementor-default elementor-kit-10 elementor-page elementor-page-11">
 			<script data-cfasync="false">
